@@ -1,0 +1,1 @@
+[Website](https://erikluimes.github.io/resonance/) · [Download](https://github.com/ErikLuimes/resonance/releases) · [Issues](https://github.com/ErikLuimes/resonance/issues) · Tunes are from the [High Voltage SID Collection](https://www.hvsc.c64.org/); their music belongs to their composers.
